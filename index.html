@@ -1,0 +1,22 @@
+<html>
+<head><meta charset="UTF-8"><title>Amazon Keywords</title></head>
+<body style="font-family:sans-serif;background:#ff9900;padding:50px;text-align:center">
+<div style="background:white;padding:30px;border-radius:20px;max-width:400px;margin:0 auto">
+<h2>Amazon Keywords</h2>
+<input id="product" placeholder="Your product" style="width:100%;padding:10px;margin:10px 0">
+<button id="b" style="width:100%;padding:15px;background:#ff9900;color:white;border:none;border-radius:10px;cursor:pointer">Find Keywords</button>
+<div id="r" style="margin-top:20px;padding:20px;background:#fff5e6;border-radius:10px">
+<p><b>Keywords:</b></p>
+<p id="k">-</p>
+</div>
+</div>
+<script>
+document.getElementById('b').onclick=function(){
+var p=document.getElementById('product').value;
+if(!p){alert('Enter product');return;}
+var kw=[p+' best seller',p+' review',p+' cheap',p+' 2024'];
+document.getElementById('k').innerText=kw.join('\n');
+};
+</script>
+</body>
+</html>
